@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kho MMO — Thư viện workflow n8n</title>
+  <meta name="description" content="Tìm và so sánh workflow n8n cho chăm sóc khách hàng, xuất bản nội dung và vận hành. Xem công cụ cần có, giá tham khảo và nhà cung cấp.">
+  <meta name="theme-color" content="#f8f9fc">
+  <style>
+:root{color-scheme:light;--ink:#172131;--muted:#546071;--paper:#fff;--surface:#f7f8fc;--line:#dce3ed;--blue:#2549b8;--blue-dark:#18378f;--coral:#bc4539;--light-coral:#fff0eb;--radius:18px;--shadow:0 12px 32px #182a4a0c;font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--paper);font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;font-size:1rem;line-height:1.55}h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default}button,input,select,a{-webkit-tap-highlight-color:transparent}:focus-visible{outline:3px solid #395dd6;outline-offset:4px}button[hidden],aside[hidden],section[hidden],div[hidden],span[hidden],p[hidden]{display:none!important}section[id]{scroll-margin-top:94px}.shell{width:min(1184px,calc(100% - 64px));margin-inline:auto}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.skip{position:fixed;z-index:10;top:8px;left:8px;transform:translateY(-140%);background:#fff;padding:10px 16px;border:1px solid var(--line)}.skip:focus{transform:none}
+.topbar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e8edf4}.header-inner{display:flex;justify-content:space-between;align-items:center;gap:26px;min-height:72px}.brand{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;color:#172131;font-size:1.33rem;font-weight:800;letter-spacing:-.045em}.brand-mmo{color:var(--blue)}.brand-mark{display:inline-block;position:relative;width:36px;height:36px;border-radius:10px;background:#233eaa;flex:none}.brand-mark:before,.brand-mark:after,.node-network:before,.node-network:after{content:'';position:absolute;height:2px;background:currentColor;border-radius:2px}.brand-mark:before{width:12px;left:9px;top:17px;color:#fff}.brand-mark:after{width:10px;left:18px;top:14px;transform:rotate(-37deg);color:#fff}.brand-mark i{background:#fff;position:absolute;width:6px;height:6px;border-radius:50%}.brand-mark i:nth-child(1){left:7px;top:15px}.brand-mark i:nth-child(2){left:16px;top:15px}.brand-mark i:nth-child(3){left:23px;top:9px;background:#ffc2ae}.header-inner nav{display:flex;gap:29px;align-items:center}.header-inner nav a{font-size:.925rem;font-weight:650;color:#394459}.header-inner nav a:hover,.footer a:hover,.resource a:hover{color:var(--blue)}.top-compare,.secondary,.text-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--blue-dark);font-size:.875rem;font-weight:750;white-space:nowrap}.top-compare:hover,.secondary:hover,.text-button:hover{background:#edf2ff;border-color:#becaf1}.compare-mark{font-size:1.08rem;line-height:1}.compare-count{min-width:20px;text-align:center;padding:1px 5px;background:#e9efff;border-radius:10px}.primary{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 15px;border:1px solid transparent;border-radius:10px;background:var(--blue);color:#fff;font-size:.9rem;font-weight:750;text-align:center}.primary:hover{background:var(--blue-dark)}
+.hero{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:58px;padding-block:61px 65px}.eyebrow{display:flex;gap:8px;align-items:center;color:var(--blue-dark);font-size:.81rem;font-weight:800;letter-spacing:.09em}.eyebrow-dot{width:8px;height:8px;border-radius:50%;background:#ec765d}.hero h1{margin-top:11px;font-size:clamp(3rem,5.65vw,5.35rem);line-height:1.01;letter-spacing:-.065em;font-weight:800}.hero h1 span{color:var(--coral)}.hero-text{color:var(--muted);margin:20px 0 22px;max-width:487px;font-size:1.08rem;line-height:1.55}.hero-search{display:flex;align-items:center;gap:10px;min-height:55px;border:1px solid #d3dce9;border-radius:13px;padding:5px 5px 5px 14px;max-width:500px;box-shadow:0 3px 10px #20396107}.hero-search input{flex:1;min-width:0;border:0;background:#fff;color:var(--ink);padding:5px 3px;font-size:.94rem}.hero-search input:focus{outline-offset:0}.hero-search input::placeholder{color:#5d6878}.search-icon{position:relative;width:14px;height:14px;border:2px solid #687789;border-radius:50%;margin-right:3px;flex:none}.search-icon:after{content:'';width:7px;height:2px;background:#687789;position:absolute;top:10px;left:9px;transform:rotate(45deg);border-radius:2px}
+.hero-board{min-width:0;padding:22px 21px 19px;border:1px solid #dce4f0;border-radius:23px;background-color:#f3f6ff;background-image:radial-gradient(#7087bb36 1px,transparent 1px);background-size:16px 16px;box-shadow:var(--shadow)}.board-top{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:.875rem;color:#475672;font-weight:650}.board-label{background:#fff;border:1px solid #dce4f0;border-radius:7px;padding:3px 9px;font-size:.82rem;color:#334276}.hero-flow{display:flex;align-items:center;margin:26px 0 21px}.hero-node{flex:1;min-width:0;min-height:122px;padding:12px 3px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#fff;border:1px solid #dce4f0;border-radius:13px;box-shadow:0 3px 12px #253e8010}.node-icon{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:11px;margin-bottom:6px;font-size:1.22rem;font-weight:800}.sheet{background:#e7f8ef;color:#0b7248}.automation{background:#ffe8e2;color:#b64134}.telegram{background:#e4f3ff;color:#1169a1}.hero-node strong{font-size:.85rem}.hero-node small,.board-result small{font-size:.75rem;color:#52627b}.node-connector{position:relative;flex:0 1 30px;min-width:14px;height:2px;background:#e67d68}.node-connector:after{position:absolute;right:0;top:-2px;content:'';width:6px;height:6px;border-top:2px solid #e67d68;border-right:2px solid #e67d68;transform:rotate(45deg)}.node-network{position:relative;width:21px;height:19px;background:radial-gradient(circle at 3px 12px,currentColor 3px,transparent 3.3px),radial-gradient(circle at 11px 12px,currentColor 3px,transparent 3.3px),radial-gradient(circle at 18px 5px,currentColor 3px,transparent 3.3px)}.node-network:before{width:9px;top:11px;left:2px}.node-network:after{width:11px;top:8px;left:9px;transform:rotate(-42deg)}.board-result{background:#fff;border:1px solid #dce4f0;border-radius:11px;padding:8px 12px;display:flex;gap:9px;align-items:center;width:max-content;max-width:100%}.board-result strong,.board-result small{display:block}.board-result strong{font-size:.82rem}.result-icon{width:27px;height:27px;background:#dcf5e8;color:#146342;display:grid;place-items:center;border-radius:8px;font-weight:800}
+.catalog-band,.guide-band{background:var(--surface);border-block:1px solid #e8edf4}.catalog,.lower-section{padding-block:45px 58px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:21px}.section-head h2,.detail h2{font-size:clamp(1.65rem,3.5vw,2.6rem);line-height:1.12;letter-spacing:-.045em;font-weight:800}.section-kicker{margin-bottom:5px}.results-count{color:var(--muted);font-size:.875rem;font-weight:650;white-space:nowrap}.categories{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.category{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:9px;padding:8px 12px;background:#fff;color:#35435a;font-size:.875rem;font-weight:700;white-space:nowrap}.category:hover{border-color:#90a5e3}.category[aria-pressed=true]{color:#fff;background:var(--blue);border-color:var(--blue)}.category-icon{display:grid;place-items:center;width:15px;font-weight:800}.filters{display:flex;flex-wrap:wrap;gap:9px 13px;align-items:end;margin-bottom:17px}.filters label{display:grid;gap:3px;font-size:.875rem;font-weight:650;color:#465269}.filters select{color:var(--ink);border:1px solid var(--line);border-radius:8px;min-height:40px;padding:6px 31px 6px 10px;appearance:none;background:#fff linear-gradient(45deg,transparent 49%,#52627b 51%,#52627b 75%,transparent 77%) right 14px center/5px 5px no-repeat;background-image:linear-gradient(45deg,transparent 50%,#52627b 50%),linear-gradient(135deg,#52627b 50%,transparent 50%);background-position:right 15px top 52%,right 10px top 52%;background-size:5px 5px;background-repeat:no-repeat;font-size:.875rem}.sort-label{margin-left:auto}.active-search{margin-bottom:14px;color:var(--muted);display:flex;gap:10px;align-items:center}.active-search .text-button{padding:4px 8px;white-space:normal}
+.product-grid,.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product{min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:11px;box-shadow:0 4px 12px #22345706}.product:hover{box-shadow:var(--shadow)}.visual{display:grid;place-items:center;min-height:107px;border-radius:11px;overflow:hidden;background-color:var(--visual);background-image:radial-gradient(#213f681d 1px,transparent 1px);background-size:13px 13px}.blue{--visual:#eaf1ff;--node:#244db0}.mint{--visual:#e6f6ef;--node:#166747}.peach{--visual:#ffede5;--node:#a14531}.lilac{--visual:#efeaff;--node:#6942ad}.mini-flow{width:min(90%,290px);display:flex;align-items:center;justify-content:center;padding:9px 5px}.mini-node{min-width:0;flex:1;display:grid;justify-items:center;gap:4px;text-align:center}.mini-node strong{display:grid;place-items:center;width:35px;height:35px;border:1px solid #fff;background:#fff;border-radius:9px;box-shadow:0 3px 9px #29395914;color:var(--node);font-size:.98rem;line-height:1}.mini-node span{max-width:100%;overflow-wrap:anywhere;font-size:.75rem;line-height:1.2;color:#273754;font-weight:650}.mini-flow .node-connector{flex:0 1 17px;min-width:7px}.mini-flow .node-connector:after{display:none}.product-body{display:flex;flex:1;flex-direction:column;padding:12px 4px 3px}.product-meta{display:flex;align-items:center;flex-wrap:wrap;gap:4px 7px;color:#4d5c70;font-size:.8rem;font-weight:650}.product-meta .dot:before{content:'·';margin-right:7px;font-weight:800}.product h3{font-size:1.12rem;line-height:1.24;letter-spacing:-.022em;margin:7px 0 5px}.product h3 a:hover{color:var(--blue)}.product-summary{color:var(--muted);line-height:1.45;margin-bottom:11px;font-size:.915rem}.product-foot{margin-top:auto;display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px;justify-content:space-between;padding:8px 0 2px;border-top:1px solid #e8edf4}.price{color:var(--blue-dark);font-weight:800;font-size:1rem;white-space:nowrap}.compare-add{min-height:36px;padding:6px 8px;font-size:.8rem}.compare-add[aria-pressed=true]{color:var(--blue-dark);border-color:#a7b9ee;background:#eef3ff}.empty{grid-column:1/-1;padding:32px;text-align:center;border:1px dashed #b8c5dc;border-radius:var(--radius);background:#fff}.empty p{margin:7px 0 13px;color:var(--muted)}
+.resource{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:19px 20px}.resource h3{margin:8px 0 6px;font-size:1.15rem}.resource p{color:var(--muted);margin-bottom:10px}.resource a,.detail .back,.source-link{color:var(--blue-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}.resource-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:#eaf1ff;color:var(--blue-dark);font-size:1.1rem;font-weight:800}.inline-apps{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.app-chip{display:inline-flex;padding:3px 8px;border-radius:7px;background:#edf2fb;color:#354769;font-size:.82rem;font-weight:650}
+.detail{padding-block:28px 65px}.detail .back{display:inline-block;margin-bottom:21px;font-size:.9rem}.detail-header{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,1fr);gap:22px}.detail-title{font-size:clamp(2.15rem,4.8vw,4rem);line-height:1.08;letter-spacing:-.055em;margin:6px 0 14px}.detail-description{color:var(--muted);font-size:1.1rem;margin-bottom:19px}.detail .visual{min-height:174px;margin-bottom:15px}.detail .mini-flow{width:min(94%,480px)}.detail .mini-node strong{width:49px;height:49px;font-size:1.4rem}.detail .mini-node span{font-size:.9rem}.detail .mini-flow .node-connector{flex-basis:35px}.purchase{align-self:start;border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:#f8faff}.purchase h2{font-size:1.1rem;margin-bottom:6px;letter-spacing:0}.purchase .price{display:block;font-size:clamp(1.1rem,2.2vw,1.45rem);margin-bottom:6px;white-space:normal}.purchase p{font-size:.9rem;color:var(--muted);margin-bottom:12px}.purchase .primary,.purchase .secondary{display:flex;width:100%;white-space:normal}.purchase .secondary{margin-top:8px}.purchase .disclosure{margin:11px 0 0;font-size:.83rem}.purchase .copy-row{display:flex;gap:8px;align-items:center;margin-top:9px}.copy-row code{overflow-wrap:anywhere}.purchase .copy-row .secondary{width:auto;white-space:nowrap;margin:0}.detail-lower{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,1fr);gap:22px;margin-top:15px}.detail-note{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:#fff}.detail-note h2{font-size:1.25rem;letter-spacing:-.02em}.detail-note p{color:var(--muted);margin-top:8px}.detail-note dl{margin:12px 0 0}.detail-note dt{font-weight:800}.detail-note dd{margin:2px 0 10px;color:var(--muted)}.detail-note ol{margin:10px 0 0;padding-left:22px}.detail-note li{padding:2px 0 6px 4px}
+.footer{border-top:1px solid var(--line);padding:24px 0 85px}.footer-inner{display:flex;justify-content:space-between;gap:15px;color:var(--muted)}.footer-inner p{margin-top:9px}.footer-inner>div:last-child{display:flex;flex-wrap:wrap;justify-content:end;gap:12px;align-items:start;font-size:.9rem;font-weight:650}.compare-tray{position:fixed;z-index:6;bottom:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 18px);padding:8px 10px;background:#fff;border:1px solid #bccef1;border-radius:13px;box-shadow:0 10px 24px #172d6d2a;color:#233b78;font-weight:750;font-size:.875rem}.compare-tray .primary{min-height:37px;padding:6px 10px}.compare-tray .text-button{padding:6px 8px}dialog{width:min(780px,calc(100% - 24px));max-height:min(84vh,720px);padding:0;border:1px solid var(--line);border-radius:17px;color:var(--ink);background:#fff;box-shadow:0 14px 45px #0c1b4038}dialog::backdrop{background:#14213b80}.dialog-head{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;background:#fff;z-index:1;padding:14px 18px;border-bottom:1px solid var(--line)}.dialog-head h2{font-size:1.28rem}.close-button{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:1.35rem;line-height:1;color:var(--ink)}.compare-content{padding:14px 18px 20px}.compare-scroll{overflow:auto;max-width:100%}table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);min-width:142px}thead th{color:var(--blue-dark)}tbody th{background:#f2f5fa;min-width:98px;color:#344461}td a,thead a{font-weight:750;text-decoration:underline;text-underline-offset:3px}.notice{position:fixed;right:16px;bottom:77px;z-index:8;max-width:min(350px,calc(100% - 32px));border-radius:10px;background:#243963;color:#fff;padding:10px 14px;font-size:.9rem;box-shadow:var(--shadow)}
+@media(max-width:900px){.shell{width:calc(100% - 44px)}.hero{gap:28px;padding-block:48px}.hero-board{padding:15px}.hero-flow{margin:17px 0}.hero-node{min-height:105px}.header-inner nav{gap:16px}.product-grid{gap:12px}}
+@media(max-width:690px){.shell{width:calc(100% - 28px)}.header-inner{display:grid;grid-template-columns:1fr auto;gap:7px 10px;min-height:0;padding-block:8px}.header-inner nav{grid-row:2;grid-column:1/-1;gap:15px;overflow:auto;white-space:nowrap}.header-inner nav a{font-size:.86rem}.brand{font-size:1.2rem}.brand-mark{width:36px;height:36px}.top-compare{padding:6px 8px}.hero{grid-template-columns:1fr;gap:23px;padding-block:32px 29px}.hero h1{font-size:clamp(2.85rem,11vw,4.15rem)}.hero-text{margin:12px 0 16px;font-size:1rem}.hero-search{gap:6px;padding-left:9px}.hero-search .primary{font-size:.82rem;padding-inline:8px}.hero-search input{font-size:.87rem}.hero-node{min-height:103px}.catalog,.lower-section{padding-block:29px 37px}.section-head{margin-bottom:14px}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 9px}.filters select{width:100%;min-width:0}.sort-label{margin:0}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.product{padding:6px;border-radius:12px}.product-body{padding:8px 3px 3px}.product h3{font-size:1rem}.product-summary{font-size:.875rem}.product-foot{align-items:start;flex-direction:column}.visual{min-height:91px}.mini-flow{width:100%;padding-inline:3px}.mini-node strong{width:28px;height:28px;font-size:.86rem}.mini-node span{font-size:.7rem}.mini-flow .node-connector{min-width:4px;flex-basis:7px}.price{font-size:.9rem}.product-meta{font-size:.75rem}.categories{gap:6px}.category{font-size:.82rem;padding:6px 7px}.resource-grid,.detail-header,.detail-lower{grid-template-columns:1fr;gap:11px}.detail{padding-block:16px 42px}.footer-inner{flex-direction:column}.footer-inner>div:last-child{justify-content:start}.compare-tray{gap:6px}.compare-tray #tray-caption{max-width:108px;line-height:1.2}.compare-tray .primary,.compare-tray .text-button{font-size:.8rem;padding-inline:6px}.detail .mini-node strong{width:38px;height:38px}}
+@media(max-width:355px){.product-grid{grid-template-columns:1fr}.hero h1{font-size:2.65rem}.board-top,.board-label{font-size:.72rem}.compare-tray #tray-caption{max-width:84px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <header class="topbar">
+    <div class="shell header-inner">
+      <a class="brand" href="#" data-home aria-label="Kho MMO, trang chủ"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Kho<span class="brand-mmo"> MMO</span></span></a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#workflows" data-home>Workflow</a><a href="#mau" data-home>Mẫu miễn phí</a><a href="#huong-dan" data-home>Hướng dẫn</a>
+      </nav>
+      <button class="top-compare" type="button" data-open-compare><span class="compare-mark" aria-hidden="true">◫</span> So sánh <span class="compare-count" data-count hidden>0</span></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="home-view">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> THƯ VIỆN WORKFLOW N8N</p>
+          <h1 id="hero-title">Tự động hóa<br><span>việc lặp lại.</span></h1>
+          <p class="hero-text">Khám phá workflow theo nhu cầu, xem công cụ cần có và so sánh các lựa chọn trước khi mua.</p>
+          <form id="hero-search" class="hero-search" role="search" aria-label="Tìm workflow">
+            <span class="search-icon" aria-hidden="true"></span><label class="sr-only" for="hero-query">Tên workflow hoặc ứng dụng</label>
+            <input id="hero-query" name="q" type="search" placeholder="Thử “Telegram” hoặc “chấm công”…">
+            <button type="submit" class="primary">Tìm workflow</button>
+          </form>
+        </div>
+        <div class="hero-board" aria-label="Ví dụ: khi bảng Google Sheets đến hạn, n8n gửi lời nhắc qua Telegram">
+          <div class="board-top"><span>Ví dụ workflow</span><span class="board-label">Nhắc việc tự động</span></div>
+          <div class="hero-flow" aria-hidden="true">
+            <div class="hero-node"><span class="node-icon sheet">▦</span><strong>Google Sheets</strong><small>Lịch nhắc</small></div><span class="node-connector"></span>
+            <div class="hero-node"><span class="node-icon automation"><span class="node-network"></span></span><strong>n8n</strong><small>Kiểm tra đến hạn</small></div><span class="node-connector"></span>
+            <div class="hero-node"><span class="node-icon telegram">➤</span><strong>Telegram</strong><small>Gửi thông báo</small></div>
+          </div>
+          <div class="board-result"><span class="result-icon" aria-hidden="true">✓</span><span><strong>Đã gửi lời nhắc</strong><small>Họp vận hành · 09:00</small></span></div>
+        </div>
+      </section>
+      <section class="catalog-band" aria-labelledby="catalog-title" id="workflows">
+        <div class="shell catalog">
+          <div class="section-head"><div><p class="eyebrow section-kicker">DANH MỤC</p><h2 id="catalog-title">Khám phá workflow</h2></div><p id="results-count" class="results-count" role="status"></p></div>
+          <div class="categories" id="category-list" role="group" aria-label="Danh mục workflow"></div>
+          <div class="filters" aria-label="Bộ lọc workflow">
+            <label>Ứng dụng<select id="app-filter"></select></label>
+            <label>Thiết lập<select id="difficulty-filter"></select></label>
+            <label>Ngân sách<select id="price-filter"><option value="">Mọi mức giá</option><option value="750000">Đến 750.000 ₫</option><option value="1000000">Đến 1.000.000 ₫</option><option value="2000000">Đến 2.000.000 ₫</option></select></label>
+            <label class="sort-label">Sắp xếp<select id="sort-filter"><option value="suggested">Đề xuất</option><option value="low">Giá tăng dần</option><option value="high">Giá giảm dần</option><option value="name">Tên A–Z</option></select></label>
+          </div>
+          <p id="active-search" class="active-search" hidden></p>
+          <div id="product-grid" class="product-grid"></div>
+          <noscript><p>Bật JavaScript để sử dụng bộ lọc và xem chi tiết workflow.</p></noscript>
+        </div>
+      </section>
+      <section class="shell lower-section" id="mau" aria-labelledby="templates-title">
+        <div class="section-head"><div><p class="eyebrow section-kicker">THỰC HÀNH</p><h2 id="templates-title">Mẫu miễn phí</h2></div></div>
+        <div id="template-grid" class="resource-grid"></div>
+      </section>
+      <section class="guide-band" id="huong-dan" aria-labelledby="guides-title"><div class="shell lower-section">
+        <div class="section-head"><div><p class="eyebrow section-kicker">TRƯỚC KHI CÀI</p><h2 id="guides-title">Hướng dẫn</h2></div></div>
+        <div class="resource-grid">
+          <article class="resource"><span class="resource-icon" aria-hidden="true">↓</span><h3>Nhập workflow từ file JSON</h3><p>Mở một workflow trong n8n, chọn <strong>Import from File</strong> trong menu dấu ba chấm. Sau khi nhập, kết nối các tài khoản cần dùng và chạy thử bằng dữ liệu mẫu.</p><a href="https://docs.n8n.io/workflows/export-import/" target="_blank" rel="noopener noreferrer">Đọc tài liệu n8n</a></article>
+          <article class="resource"><span class="resource-icon" aria-hidden="true">₫</span><h3>Kiểm tra chi phí trước khi mua</h3><p>Hỏi nhà cung cấp gói có bàn giao file hay kèm cài đặt. Tính thêm hosting n8n, phí API và phí duy trì những ứng dụng workflow cần để chạy.</p><a href="#workflows" data-home>Xem các workflow để so sánh</a></article>
+        </div>
+      </div></section>
+    </div>
+    <section id="detail-view" class="shell detail" aria-label="Chi tiết workflow" hidden></section>
+  </main>
+  <footer class="footer"><div class="shell footer-inner"><div><a class="brand" href="#" data-home><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Kho<span class="brand-mmo"> MMO</span></span></a><p>Danh mục độc lập về workflow n8n. Nhà cung cấp tiếp nhận đơn và hỗ trợ theo gói.</p></div><div><a href="#workflows" data-home>Danh mục workflow</a><a href="#huong-dan" data-home>Hướng dẫn</a></div></div></footer>
+  <aside id="compare-tray" class="compare-tray" aria-label="Workflow đã chọn để so sánh" hidden><span id="tray-caption"></span><button type="button" class="text-button" data-reset-compare>Xóa lựa chọn</button><button type="button" class="primary" data-open-compare>So sánh</button></aside>
+  <dialog id="compare-dialog" aria-labelledby="compare-title"><div class="dialog-head"><h2 id="compare-title">So sánh workflow</h2><form method="dialog"><button class="close-button" aria-label="Đóng bảng so sánh">×</button></form></div><div id="compare-content" class="compare-content"></div></dialog>
+  <p id="notice" class="notice" role="status" hidden></p>
+  <script id="catalog-data" type="application/json">{"products":[{"id":"chatbot-facebook","name":"Chatbot Facebook AI","category":"chatbot","tone":"blue","summary":"Trả lời tin nhắn Fanpage và ghi thông tin khách về bảng theo dõi.","apps":["Facebook","Google Sheets","OpenAI"],"nodes":["Facebook","AI","Google Sheets"],"difficulty":"Cần cấu hình","price":1350000,"maxPrice":7450000,"setup":"Fanpage có quyền quản trị, môi trường n8n và tài khoản AI theo cấu hình. Cần kết nối Google Sheets nếu dùng bảng để lưu thông tin.","result":"Phản hồi tin nhắn và chuyển thông tin khách vào bảng theo dõi hoặc quy trình chăm sóc khách hàng.","cost":"Kiểm tra phí mô hình AI, hosting n8n và phần hỗ trợ thiết lập Fanpage khi chọn gói.","demo":["Khách hỏi cửa hàng có giao vào cuối tuần không.","Workflow dùng thông tin cửa hàng để soạn câu trả lời.","Khách nhận phản hồi. Thông tin tư vấn có thể được lưu vào bảng theo dõi."],"vendor":"Tạp Hóa MMO","sourceUrl":"https://taphoammo.vn/workflow-chatbot-facebook-ai-agent-n8n","referral":null},{"id":"chatbot-telegram","name":"Chatbot Telegram AI","category":"chatbot","tone":"mint","summary":"Tạo trợ lý AI trả lời tin nhắn trong Telegram theo kịch bản của bạn.","apps":["Telegram","OpenAI"],"nodes":["Telegram","n8n","AI"],"difficulty":"Cần cấu hình","price":750000,"maxPrice":6850000,"setup":"Một bot Telegram, môi trường n8n và tài khoản dịch vụ AI mà bạn chọn.","result":"Bot tiếp nhận câu hỏi và trả lời trong cuộc trò chuyện Telegram đã cấu hình.","cost":"Kiểm tra phí dịch vụ AI và chi phí duy trì môi trường n8n.","demo":["Một thành viên gửi câu hỏi về giờ hỗ trợ trong Telegram.","Workflow chuyển câu hỏi đến mô hình AI theo hướng dẫn đã cài.","Bot gửi phản hồi trong cuộc trò chuyện."],"vendor":"Tạp Hóa MMO","sourceUrl":"https://taphoammo.vn/workflow-chatbot-telegram-ai-agent-n8n","referral":null},{"id":"lich-dang-facebook","name":"Viết bài và hẹn lịch Facebook","category":"noi-dung","tone":"peach","summary":"Tự động hóa khâu soạn nội dung và đăng lên Fanpage theo lịch đã đặt.","apps":["Facebook","OpenAI"],"nodes":["Lịch chạy","AI","Facebook"],"difficulty":"Cần cấu hình","price":860000,"maxPrice":6960000,"setup":"Môi trường n8n, quyền đăng bài trên Fanpage và dịch vụ tạo nội dung theo cấu hình.","result":"Bài đăng Facebook được tạo từ chủ đề và đưa vào quy trình đăng theo lịch.","cost":"Kiểm tra phí tạo nội dung bằng AI và chi phí hosting hoặc cài đặt.","demo":["Đến lịch đã đặt, workflow nhận chủ đề giới thiệu một sản phẩm.","Node AI soạn nội dung dựa trên mẫu bài đã cấu hình.","Workflow gửi bài đến Fanpage đã kết nối."],"vendor":"Tạp Hóa MMO","sourceUrl":"https://taphoammo.vn/workflow-tu-dong-viet-bai-va-hen-lich-dang-len-facebook-n8n","referral":null},{"id":"chatbot-zalo","name":"Chatbot Zalo AI","category":"chatbot","tone":"lilac","summary":"Hỗ trợ trả lời câu hỏi của khách và gửi thông tin sản phẩm qua Zalo.","apps":["Zalo"],"nodes":["Zalo","n8n","AI"],"difficulty":"Cần tích hợp","price":1670000,"maxPrice":7770000,"setup":"Môi trường n8n. Xác nhận với bên bán loại tài khoản Zalo, quyền kết nối và cách cấu hình dữ liệu sản phẩm.","result":"Phản hồi khách hàng dựa trên thông tin sản phẩm đã cấu hình.","cost":"Hỏi bên bán về phí tài khoản Zalo, dịch vụ AI và phí triển khai theo gói.","demo":["Khách nhắn xin bảng giá sản phẩm.","Workflow xác định nhóm thông tin cần tìm.","Khách nhận câu trả lời hoặc nội dung bảng giá đã cấu hình."],"vendor":"Tạp Hóa MMO","sourceUrl":"https://taphoammo.vn/workflow-chatbot-zalo-ai-agent-n8n","referral":null},{"id":"bien-ban-cuoc-hop","name":"Biên bản và phụ đề từ cuộc họp","category":"van-hanh","tone":"blue","summary":"Chuyển nội dung ghi lại thành phụ đề, biên bản hoặc bản nháp bài viết.","apps":["AI phiên âm"],"nodes":["Bản ghi","AI","Tài liệu"],"difficulty":"Cần cấu hình","price":590000,"maxPrice":6690000,"setup":"Video hoặc âm thanh nguồn phù hợp, môi trường n8n và dịch vụ xử lý bản ghi theo gói.","result":"Văn bản có thể dùng để rà soát biên bản, phụ đề hoặc biên tập lại thành bài viết.","cost":"Kiểm tra phí phiên âm, giới hạn độ dài tệp và phí xử lý AI theo gói.","demo":["Người dùng chọn bản ghi cuộc họp cần xử lý.","Workflow chuyển lời nói thành văn bản và tạo bản tóm tắt.","Người phụ trách rà soát quyết định và các đầu việc trong biên bản."],"vendor":"Tạp Hóa MMO","sourceUrl":"https://taphoammo.vn/workflow-video-thanh-bai-viet","referral":null},{"id":"ban-tin-nganh","name":"Bản tin ngành có trích nguồn","category":"bao-cao","tone":"mint","summary":"Tổng hợp các tin theo chủ đề thành bản tin có đường dẫn nguồn.","apps":["Nguồn tin","AI tổng hợp"],"nodes":["Nguồn tin","AI","Tài liệu"],"difficulty":"Cần cấu hình","price":790000,"maxPrice":6890000,"setup":"Môi trường n8n, chủ đề theo dõi và các nguồn cung cấp tin phù hợp.","result":"Bản tin theo chủ đề với phần tóm tắt và liên kết để đọc hoặc kiểm tra nguồn.","cost":"Kiểm tra chi phí xử lý AI và các nguồn có yêu cầu thuê bao.","demo":["Workflow lấy thông tin từ các nguồn đã chọn.","Các mục được tổng hợp và rút gọn theo chủ đề.","Người đọc nhận bản tin có đường dẫn để đối chiếu."],"vendor":"Tạp Hóa MMO","sourceUrl":"https://taphoammo.vn/workflow-ban-tin-nganh","referral":null},{"id":"wordpress-tu-dong","name":"Viết và đăng bài WordPress","category":"noi-dung","tone":"lilac","summary":"Đưa nội dung từ chủ đề đã chọn vào quy trình xuất bản WordPress.","apps":["WordPress","AI viết bài"],"nodes":["Chủ đề","AI","WordPress"],"difficulty":"Cần tích hợp","price":1800000,"maxPrice":7900000,"setup":"Website WordPress có quyền tạo bài, môi trường n8n và dịch vụ tạo nội dung theo gói.","result":"Bài viết từ chủ đề được gửi đến website WordPress đã kết nối.","cost":"Xác nhận chi phí mô hình AI, chi phí website và các lựa chọn cài đặt.","demo":["Workflow nhận chủ đề cho một bài hướng dẫn.","Nội dung được soạn theo cấu trúc đã thiết lập.","Workflow gửi bài đến website WordPress."],"vendor":"Tạp Hóa MMO","sourceUrl":"https://taphoammo.vn/workflow-tu-dong-viet-bai-va-dang-len-wordpress-n8n","referral":null},{"id":"cham-cong-tin-nhan","name":"Chấm công qua tin nhắn","category":"van-hanh","tone":"peach","summary":"Ghi nhận thông tin chấm công từ tin nhắn vào quy trình theo dõi nội bộ.","apps":["Tin nhắn"],"nodes":["Tin nhắn","n8n","Bảng công"],"difficulty":"Cần tích hợp","price":750000,"maxPrice":6850000,"setup":"Môi trường n8n, kênh tin nhắn và nguồn lưu trữ được nhà cung cấp hỗ trợ.","result":"Thông tin chấm công được ghi lại để bộ phận phụ trách kiểm tra.","cost":"Kiểm tra phí tích hợp kênh nhắn tin và cấu hình bảng công theo gói.","demo":["Nhân viên gửi tin nhắn chấm công theo định dạng được cài.","Workflow kiểm tra đơn vị và thời gian ghi nhận.","Kết quả xuất hiện trong bảng công để người phụ trách đối chiếu."],"vendor":"Tạp Hóa MMO","sourceUrl":"https://taphoammo.vn/workflow-n8n-cham-cong-nhan-vien-bang-tin-nhan","referral":null}],"categories":[{"id":"chatbot","label":"Chatbot & CSKH","icon":"chat"},{"id":"noi-dung","label":"Nội dung & xuất bản","icon":"document"},{"id":"van-hanh","label":"Vận hành","icon":"clock"},{"id":"bao-cao","label":"Bản tin & báo cáo","icon":"chart"}],"templates":[{"name":"Nhắc việc từ Google Sheets qua Telegram","text":"Đọc lịch nhắc việc trong bảng tính và gửi tin nhắn khi đến hạn.","apps":["Google Sheets","Telegram"],"url":"https://n8n.io/workflows/22237-send-one-off-and-repeating-reminders-from-google-sheets-to-telegram/"},{"name":"Gom ý tưởng từ Telegram vào Google Sheets","text":"Ghi nhận ý tưởng gửi bằng tin nhắn hoặc giọng nói và sắp xếp chúng trong bảng tính.","apps":["Telegram","AI","Google Sheets"],"url":"https://n8n.io/workflows/8377-capture-and-organize-ideas-via-telegram-with-gpt-4-and-google-sheets/"}]}</script>
+  <script>
+'use strict';
+
+const catalog = JSON.parse(document.querySelector('#catalog-data').textContent);
+const productById = new Map(catalog.products.map(product => [product.id, product]));
+const categories = [{ id: '', label: 'Tất cả', icon: 'all' }, ...catalog.categories];
+const categoryById = new Map(categories.map(category => [category.id, category]));
+const apps = [...new Set(catalog.products.flatMap(product => product.apps))].sort((a, b) => a.localeCompare(b, 'vi'));
+const difficulties = [...new Set(catalog.products.map(product => product.difficulty))];
+const sorter = new Map([
+  ['low', (a, b) => a.price - b.price],
+  ['high', (a, b) => b.price - a.price],
+  ['name', (a, b) => a.name.localeCompare(b.name, 'vi')],
+]);
+const brandTitle = 'Kho MMO — Thư viện workflow n8n';
+const compareLimit = 3;
+const compareKey = 'kho-mmo.compare.v1';
+const priceFormat = new Intl.NumberFormat('vi-VN');
+const categoryIcons = { all: '▦', chat: '▣', document: '▤', clock: '◷', chart: '▥' };
+const nodeIcons = {
+  Facebook: 'f', Telegram: '➤', Zalo: 'Z', WordPress: 'W', 'Google Sheets': '▦', AI: '✦', n8n: '◉',
+  'Lịch chạy': '◷', 'Bản ghi': '▶', 'Tài liệu': '▤', 'Chủ đề': '≡', 'Tin nhắn': '▣', 'Bảng công': '▦', 'Nguồn tin': '▥',
+};
+const find = selector => document.querySelector(selector);
+const home = find('#home-view');
+const detail = find('#detail-view');
+const dialog = find('#compare-dialog');
+const queryInput = find('#hero-query');
+const filters = [
+  { name: 'app', element: find('#app-filter'), values: apps },
+  { name: 'level', element: find('#difficulty-filter'), values: difficulties },
+  { name: 'price', element: find('#price-filter'), values: ['750000', '1000000', '2000000'] },
+  { name: 'sort', element: find('#sort-filter'), values: ['suggested', ...sorter.keys()], fallback: 'suggested' },
+];
+
+let categoryId = '';
+let queryText = '';
+let noticeTimeout;
+let selected = readComparison();
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
+}
+
+function urlHttps(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' ? url.href : '';
+  } catch {
+    return '';
+  }
+}
+
+function normalize(value) {
+  return value.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu, '').replaceAll('đ', 'd').trim();
+}
+
+function money(value) {
+  return `${priceFormat.format(value)} ₫`;
+}
+
+function readComparison() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(compareKey) || '[]');
+    return Array.isArray(saved) ? [...new Set(saved)].filter(id => productById.has(id)).slice(0, compareLimit) : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveComparison() {
+  try { localStorage.setItem(compareKey, JSON.stringify(selected)); } catch { /* Session storage is optional. */ }
+  renderCompareControls();
+  if (dialog.open) renderCompareContent();
+}
+
+function notify(message) {
+  const notice = find('#notice');
+  clearTimeout(noticeTimeout);
+  notice.textContent = message;
+  notice.hidden = false;
+  noticeTimeout = setTimeout(() => { notice.hidden = true; }, 3600);
+}
+
+function currentRoute() {
+  const url = new URL(location.href);
+  if (url.protocol === 'file:' && url.hash.startsWith('#?')) {
+    const params = new URLSearchParams(url.hash.slice(2));
+    url.hash = params.get('section') || '';
+    params.delete('section');
+    url.search = params.toString();
+  }
+  return url;
+}
+
+function navigationUrl(route) {
+  if (route.protocol !== 'file:') return route;
+  const url = new URL(location.href);
+  const params = new URLSearchParams(route.search);
+  if (route.hash && params.size) params.set('section', route.hash.slice(1));
+  url.hash = params.size ? `?${params}` : route.hash;
+  return url;
+}
+
+function routeUrl(id, hash = '') {
+  const url = currentRoute();
+  if (id) url.searchParams.set('workflow', id);
+  else url.searchParams.delete('workflow');
+  url.hash = hash;
+  return url;
+}
+
+function matchUrl(url) {
+  const matches = url.searchParams.get('workflow');
+  return matches ? productById.get(matches) : undefined;
+}
+
+function updateListUrl() {
+  const url = currentRoute();
+  const values = [ ['q', queryText], ['category', categoryId], ...filters.map(filter => [filter.name, filter.element.value === filter.fallback ? '' : filter.element.value]) ];
+  for (const [name, value] of values) {
+    if (value) url.searchParams.set(name, value);
+    else url.searchParams.delete(name);
+  }
+  const destination = navigationUrl(url);
+  if (destination.href !== location.href) history.replaceState(null, '', destination);
+}
+
+function showAnchor(hash) {
+  if (!hash || hash === '#') {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    return;
+  }
+  document.getElementById(hash.slice(1))?.scrollIntoView();
+}
+
+function go(url) {
+  const destination = navigationUrl(url);
+  if (destination.href !== location.href) history.pushState(null, '', destination);
+  renderRoute(url, true);
+}
+
+function drawFlow(product) {
+  const nodes = product.nodes.map(node => `<div class="mini-node"><strong aria-hidden="true">${nodeIcons[node] || '•'}</strong><span>${escapeHtml(node)}</span></div>`);
+  return `<div class="visual ${escapeHtml(product.tone)}"><div class="mini-flow">${nodes.join('<span class="node-connector" aria-hidden="true"></span>')}</div></div>`;
+}
+
+function appTags(appList) {
+  return `<div class="inline-apps">${appList.map(app => `<span class="app-chip">${escapeHtml(app)}</span>`).join('')}</div>`;
+}
+
+function compareButton(product) {
+  const checked = selected.includes(product.id);
+  return `<button class="secondary compare-add" type="button" data-compare="${escapeHtml(product.id)}" aria-pressed="${checked}" aria-label="So sánh ${escapeHtml(product.name)}">${checked ? '✓ Đã chọn' : '+ So sánh'}</button>`;
+}
+
+function card(product) {
+  const url = escapeHtml(navigationUrl(routeUrl(product.id)).href);
+  const category = categoryById.get(product.category);
+  return `<article class="product">
+    <a href="${url}" data-route="${escapeHtml(product.id)}" aria-hidden="true" tabindex="-1">${drawFlow(product)}</a>
+    <div class="product-body"><div class="product-meta"><span>${escapeHtml(category.label)}</span><span class="dot">${escapeHtml(product.vendor)}</span></div>
+    <h3><a href="${url}" data-route="${escapeHtml(product.id)}">${escapeHtml(product.name)}</a></h3>
+    <p class="product-summary">${escapeHtml(product.summary)}</p>
+    <div class="product-foot"><span class="price">Từ ${money(product.price)}</span>${compareButton(product)}</div></div>
+  </article>`;
+}
+
+function renderList() {
+  const filterInputs = Object.fromEntries(filters.map(({ name, element }) => [name, element.value]));
+  const words = normalize(queryText).split(/\s+/).filter(Boolean);
+  const found = catalog.products.filter(product => {
+    const searchable = normalize([product.name, product.summary, categoryById.get(product.category).label, ...product.apps, ...product.nodes].join(' '));
+    return (!categoryId || product.category === categoryId)
+      && (!filterInputs.app || product.apps.includes(filterInputs.app))
+      && (!filterInputs.level || product.difficulty === filterInputs.level)
+      && (!filterInputs.price || product.price <= Number(filterInputs.price))
+      && words.every(word => searchable.includes(word));
+  });
+  if (sorter.has(filterInputs.sort)) found.sort(sorter.get(filterInputs.sort));
+  find('#results-count').textContent = `${found.length} workflow`;
+  const activeSearch = find('#active-search');
+  activeSearch.hidden = !queryText;
+  activeSearch.innerHTML = queryText ? `Kết quả cho “${escapeHtml(queryText)}” <button type="button" class="text-button" data-clear-search>Xóa tìm kiếm</button>` : '';
+  find('#product-grid').innerHTML = found.length ? found.map(card).join('') : '<div class="empty"><h3>Chưa tìm thấy workflow phù hợp</h3><p>Thử tên ứng dụng khác hoặc nới bộ lọc.</p><button class="secondary" type="button" data-clear-filters>Xóa tất cả bộ lọc</button></div>';
+  document.querySelectorAll('[data-category]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.category === categoryId)));
+}
+
+function listChanged() {
+  updateListUrl();
+  renderList();
+}
+
+function restoreFilters(url) {
+  const params = url.searchParams;
+  queryText = (params.get('q') || '').slice(0, 120);
+  queryInput.value = queryText;
+  categoryId = categoryById.has(params.get('category')) ? params.get('category') : '';
+  for (const filter of filters) {
+    const value = params.get(filter.name);
+    filter.element.value = filter.values.includes(value) ? value : (filter.fallback || '');
+  }
+}
+
+function renderDetail(product) {
+  document.title = `${product.name} — Kho MMO`;
+  const vendorUrl = urlHttps(product.sourceUrl);
+  const trackingUrl = urlHttps(product.referral?.url);
+  const code = product.referral?.code?.trim();
+  const providerUrl = escapeHtml(trackingUrl || vendorUrl);
+  const rel = trackingUrl || code ? 'noopener noreferrer sponsored' : 'noopener noreferrer';
+  const category = categoryById.get(product.category);
+  detail.innerHTML = `<a class="back" href="${escapeHtml(navigationUrl(routeUrl(null, '#workflows')).href)}" data-home data-section="workflows">Về danh mục workflow</a>
+    <div class="detail-header"><div>
+      <p class="eyebrow">${escapeHtml(category.label)}</p>
+      <h1 class="detail-title" tabindex="-1">${escapeHtml(product.name)}</h1>
+      <p class="detail-description">${escapeHtml(product.summary)}</p>${drawFlow(product)}${appTags(product.apps)}
+    </div><aside class="purchase" aria-label="Thông tin mua">
+      <h2>Giá tham khảo tại ${escapeHtml(product.vendor)}</h2><strong class="price">${money(product.price)} – ${money(product.maxPrice)}</strong>
+      <p>Giá và nội dung bàn giao tùy gói. Xem trang nhà cung cấp để kiểm tra giá, tùy chọn cài đặt và phạm vi hỗ trợ.</p>
+      <a class="primary" href="${providerUrl}" target="_blank" rel="${rel}">Xem gói tại ${escapeHtml(product.vendor)}</a>
+      ${code ? `<div class="copy-row"><code id="referral-code">${escapeHtml(code)}</code><button class="secondary" type="button" data-copy-code>Sao chép mã</button></div>` : ''}
+      ${compareButton(product)}
+      <p class="disclosure">${trackingUrl || code ? 'Kho MMO có thể nhận hoa hồng khi bạn mua qua liên kết hoặc mã giới thiệu.' : 'Bạn đặt hàng và thanh toán trên website của nhà cung cấp.'}</p>
+    </aside></div>
+    <div class="detail-lower"><article class="detail-note"><h2>Ví dụ minh họa</h2><ol>${product.demo.map(step => `<li>${escapeHtml(step)}</li>`).join('')}</ol><p><strong>Kết quả</strong> · ${escapeHtml(product.result)}</p></article>
+    <article class="detail-note"><h2>Trước khi mua</h2><dl><dt>Cần chuẩn bị</dt><dd>${escapeHtml(product.setup)}</dd><dt>Chi phí cần kiểm tra</dt><dd>${escapeHtml(product.cost)}</dd></dl>
+    <a class="source-link" href="${escapeHtml(vendorUrl)}" target="_blank" rel="noopener noreferrer">Nguồn thông tin sản phẩm</a></article></div>`;
+}
+
+function renderRoute(url, moveFocus = false) {
+  const product = matchUrl(url);
+  restoreFilters(url);
+  detail.hidden = !product;
+  home.hidden = Boolean(product);
+  if (product) {
+    renderDetail(product);
+    if (moveFocus) {
+      detail.querySelector('h1').focus({ preventScroll: true });
+      showAnchor('');
+    }
+  } else {
+    document.title = brandTitle;
+    renderList();
+    if (moveFocus || url.hash) showAnchor(url.hash);
+    if (url.searchParams.has('workflow')) notify('Workflow này chưa có trong danh mục.');
+  }
+  renderCompareControls();
+}
+
+function renderCompareControls() {
+  document.querySelectorAll('[data-compare]').forEach(button => {
+    const checked = selected.includes(button.dataset.compare);
+    button.setAttribute('aria-pressed', String(checked));
+    button.textContent = checked ? '✓ Đã chọn' : '+ So sánh';
+  });
+  document.querySelectorAll('[data-count]').forEach(element => {
+    element.textContent = selected.length;
+    element.hidden = !selected.length;
+  });
+  find('#compare-tray').hidden = !selected.length;
+  find('#tray-caption').textContent = `Đã chọn ${selected.length}/${compareLimit} workflow`;
+}
+
+function renderCompareContent() {
+  const products = selected.map(id => productById.get(id));
+  const content = find('#compare-content');
+  if (!products.length) {
+    content.innerHTML = '<p>Chọn <strong>+ So sánh</strong> ở dưới mỗi workflow trong danh mục để thêm tối đa 3 sản phẩm.</p>';
+    return;
+  }
+  const header = products.map(product => `<th scope="col"><a href="${escapeHtml(navigationUrl(routeUrl(product.id)).href)}" data-route="${escapeHtml(product.id)}">${escapeHtml(product.name)}</a></th>`).join('');
+  const rows = [
+    ['Nhà cung cấp', product => product.vendor],
+    ['Giá tham khảo', product => `${money(product.price)} – ${money(product.maxPrice)}`],
+    ['Ứng dụng', product => product.apps.join(', ')],
+    ['Thiết lập', product => product.difficulty],
+    ['Đầu ra', product => product.result],
+    ['Phí cần kiểm tra', product => product.cost],
+  ].map(([label, value]) => `<tr><th scope="row">${label}</th>${products.map(product => `<td>${escapeHtml(value(product))}</td>`).join('')}</tr>`).join('');
+  content.innerHTML = `${products.length === 1 ? '<p>Chọn thêm một workflow để đối chiếu.</p>' : ''}<div class="compare-scroll" tabindex="0" role="region" aria-label="Bảng so sánh"><table><thead><tr><th scope="col">Tiêu chí</th>${header}</tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
+find('#category-list').innerHTML = categories.map(category => `<button class="category" type="button" data-category="${escapeHtml(category.id)}" aria-pressed="false"><span class="category-icon" aria-hidden="true">${categoryIcons[category.icon]}</span>${escapeHtml(category.label)}</button>`).join('');
+for (const [index, label] of [[0, 'Tất cả ứng dụng'], [1, 'Mọi mức thiết lập']]) {
+  const filter = filters[index];
+  filter.element.innerHTML = `<option value="">${label}</option>${filter.values.map(value => `<option>${escapeHtml(value)}</option>`).join('')}`;
+}
+find('#template-grid').innerHTML = catalog.templates.map(template => `<article class="resource"><span class="resource-icon" aria-hidden="true">▦</span><h3>${escapeHtml(template.name)}</h3><p>${escapeHtml(template.text)}</p>${appTags(template.apps)}<a href="${escapeHtml(urlHttps(template.url))}" target="_blank" rel="noopener noreferrer">Xem mẫu trên n8n</a></article>`).join('');
+
+find('#hero-search').addEventListener('submit', event => {
+  event.preventDefault();
+  queryText = queryInput.value.trim().slice(0, 120);
+  listChanged();
+  showAnchor('#workflows');
+});
+queryInput.addEventListener('search', () => {
+  if (!queryInput.value && queryText) {
+    queryText = '';
+    listChanged();
+  }
+});
+for (const filter of filters) filter.element.addEventListener('change', listChanged);
+window.addEventListener('popstate', () => renderRoute(currentRoute(), true));
+
+document.addEventListener('click', async event => {
+  const link = event.target.closest('a');
+  if (link && (link.hasAttribute('data-route') || link.hasAttribute('data-home'))) {
+    if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (dialog.open) dialog.close();
+    const hash = link.dataset.section ? `#${link.dataset.section}` : link.getAttribute('href')?.startsWith('#') ? link.getAttribute('href') : '';
+    go(routeUrl(link.dataset.route, hash));
+    return;
+  }
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.hasAttribute('data-category')) {
+    categoryId = button.dataset.category;
+    listChanged();
+  } else if (button.hasAttribute('data-clear-search')) {
+    queryText = '';
+    queryInput.value = '';
+    listChanged();
+    queryInput.focus({ preventScroll: true });
+  } else if (button.hasAttribute('data-clear-filters')) {
+    restoreFilters(new URL(location.pathname, location.href));
+    listChanged();
+    find('[data-category=""]').focus({ preventScroll: true });
+  } else if (button.hasAttribute('data-compare')) {
+    const id = button.dataset.compare;
+    if (selected.includes(id)) selected = selected.filter(value => value !== id);
+    else if (selected.length < compareLimit) selected.push(id);
+    else {
+      notify('Có thể so sánh tối đa 3 workflow. Bỏ chọn một mục để thêm mục mới.');
+      return;
+    }
+    saveComparison();
+  } else if (button.hasAttribute('data-reset-compare')) {
+    selected = [];
+    saveComparison();
+    find('.top-compare').focus({ preventScroll: true });
+  } else if (button.hasAttribute('data-open-compare')) {
+    renderCompareContent();
+    dialog.showModal();
+  } else if (button.hasAttribute('data-copy-code')) {
+    const codeElement = find('#referral-code');
+    try {
+      await navigator.clipboard.writeText(codeElement.textContent);
+      notify('Đã sao chép mã giới thiệu.');
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(codeElement);
+      window.getSelection()?.removeAllRanges();
+      window.getSelection()?.addRange(range);
+      notify('Mã đã được chọn. Nhấn Ctrl+C hoặc ⌘C để sao chép.');
+    }
+  }
+});
+
+renderRoute(currentRoute());
+
+</script>
+</body>
+</html>
