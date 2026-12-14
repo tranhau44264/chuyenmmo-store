@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Kho MMO</title>
+<script>
+  const current = new URL(location.href);
+  const destination = new URL('index.html', current);
+  if (current.protocol !== 'file:') {
+    destination.pathname = current.pathname.replace(/\/(?:workflow|dashboard)(?:\.html)?\/?$/, '/');
+  }
+  const fragmentQuery = current.hash.startsWith('#?') ? new URLSearchParams(current.hash.slice(2)) : null;
+  const params = new URLSearchParams(fragmentQuery || current.search);
+  const section = fragmentQuery ? params.get('section') : current.hash.slice(1);
+  params.delete('section');
+  if (current.protocol !== 'file:') params.delete('q');
+  params.set('view', 'workflow');
+  destination.search = params.toString();
+  destination.hash = section || '';
+  location.replace(destination.href);
+</script>
+</head>
+<body><p><a href="./index.html?view=workflow">Mở trang Kho MMO</a></p></body>
+</html>
