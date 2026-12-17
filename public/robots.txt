@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /?view=dashboard
+Disallow: /*?view=dashboard*
+Disallow: /*?q=*
+
+Sitemap: https://chuyenmmo.store/sitemap.xml
