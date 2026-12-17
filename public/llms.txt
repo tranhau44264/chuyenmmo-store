@@ -1,0 +1,43 @@
+# Kho Nguyên Liệu MMO (chuyenmmo.store)
+
+> Thư viện Workflow n8n AI, dịch vụ tư vấn cài đặt tự động hóa theo ngành và hạ tầng Cloud (Cloud VPS, Cloud Phone, Proxy, Máy chủ riêng) tại Việt Nam.
+
+## Thông tin chính thức
+- Website: https://chuyenmmo.store/
+- Cẩm nang hướng dẫn n8n: https://chuyenmmo.store/huong-dan/
+- Kênh YouTube chính thức (Trạm Văn Phòng): https://www.youtube.com/channel/UClGnQW8ekshOXwYqKQKgeEw
+- Zalo kỹ thuật viên (Hậu Trần): https://zaloapp.com/qr/p/v84lncnyag8g
+- Email hỗ trợ: hautran6704@gmail.com
+- Sitemap: https://chuyenmmo.store/sitemap.xml
+- Bản tài liệu đầy đủ cho AI: https://chuyenmmo.store/llms-full.txt
+
+## Danh mục 8 Workflow n8n AI
+- [Chatbot Facebook AI](https://chuyenmmo.store/workflow/chatbot-facebook/): Trả lời tin nhắn Fanpage và ghi thông tin khách về bảng theo dõi. (Danh mục: Chatbot & CSKH; Ứng dụng: Facebook, Google Sheets, OpenAI; Giá mẫu tham khảo: 1.350.000 ₫ – 7.450.000 ₫)
+- [Chatbot Telegram AI](https://chuyenmmo.store/workflow/chatbot-telegram/): Tạo trợ lý AI trả lời tin nhắn trong Telegram theo kịch bản của bạn. (Danh mục: Chatbot & CSKH; Ứng dụng: Telegram, OpenAI; Giá mẫu tham khảo: 750.000 ₫ – 6.850.000 ₫)
+- [Viết bài và hẹn lịch Facebook](https://chuyenmmo.store/workflow/lich-dang-facebook/): Tự động hóa khâu soạn nội dung và đăng lên Fanpage theo lịch đã đặt. (Danh mục: Nội dung & xuất bản; Ứng dụng: Facebook, OpenAI; Giá mẫu tham khảo: 860.000 ₫ – 6.960.000 ₫)
+- [Chatbot Zalo AI](https://chuyenmmo.store/workflow/chatbot-zalo/): Hỗ trợ trả lời câu hỏi của khách và gửi thông tin sản phẩm qua Zalo. (Danh mục: Chatbot & CSKH; Ứng dụng: Zalo; Giá mẫu tham khảo: 1.670.000 ₫ – 7.770.000 ₫)
+- [Biên bản và phụ đề từ cuộc họp](https://chuyenmmo.store/workflow/bien-ban-cuoc-hop/): Chuyển nội dung ghi lại thành phụ đề, biên bản hoặc bản nháp bài viết. (Danh mục: Vận hành; Ứng dụng: AI phiên âm; Giá mẫu tham khảo: 590.000 ₫ – 6.690.000 ₫)
+- [Bản tin ngành có trích nguồn](https://chuyenmmo.store/workflow/ban-tin-nganh/): Tổng hợp các tin theo chủ đề thành bản tin có đường dẫn nguồn. (Danh mục: Bản tin & báo cáo; Ứng dụng: Nguồn tin, AI tổng hợp; Giá mẫu tham khảo: 790.000 ₫ – 6.890.000 ₫)
+- [Viết và đăng bài WordPress](https://chuyenmmo.store/workflow/wordpress-tu-dong/): Đưa nội dung từ chủ đề đã chọn vào quy trình xuất bản WordPress. (Danh mục: Nội dung & xuất bản; Ứng dụng: WordPress, AI viết bài; Giá mẫu tham khảo: 1.800.000 ₫ – 7.900.000 ₫)
+- [Chấm công qua tin nhắn](https://chuyenmmo.store/workflow/cham-cong-tin-nhan/): Ghi nhận thông tin chấm công từ tin nhắn vào quy trình theo dõi nội bộ. (Danh mục: Vận hành; Ứng dụng: Tin nhắn; Giá mẫu tham khảo: 750.000 ₫ – 6.850.000 ₫)
+
+## Hướng dẫn & So sánh chuyên sâu
+- [Workflow n8n là gì? 8 ứng dụng tự động hóa thực chiến cho văn phòng & bán hàng](https://chuyenmmo.store/huong-dan/workflow-n8n-la-gi/): Giải thích dễ hiểu workflow n8n là gì, cách hoạt động, chi phí tự host trên Cloud VPS và danh sách 8 workflow n8n AI phổ biến nhất năm 2026 tại chuyenmmo.store.
+- [So sánh Chatbot AI Facebook, Zalo và Telegram bằng n8n: Chủ shop nên cài kênh nào trước?](https://chuyenmmo.store/huong-dan/chatbot-ai-facebook-zalo-telegram/): Bảng so sánh chi tiết Chatbot Facebook AI, Chatbot Zalo AI và Chatbot Telegram AI dùng workflow n8n về giá mẫu, độ phức tạp tích hợp và ngành nghề phù hợp.
+- [Cách chọn Cloud VPS chạy n8n 24/7 ổn định, không cần bật máy tính cá nhân](https://chuyenmmo.store/huong-dan/chay-n8n-24-7-tren-cloud-vps/): Hướng dẫn chọn cấu hình CPU, RAM, ổ đĩa Cloud VPS chạy workflow n8n và chatbot AI 24/7 mượt mà, so sánh Cloud VPS với n8n Cloud và Máy chủ riêng.
+- [Tự động viết và hẹn lịch đăng bài Facebook & WordPress bằng AI Workflow n8n](https://chuyenmmo.store/huong-dan/dang-bai-facebook-wordpress-tu-dong-ai/): Hướng dẫn quy trình dùng n8n + Google Sheets + AI tự soạn nội dung, gắn ảnh và đăng bài đều đặn lên nhiều Fanpage Facebook và website WordPress.
+- [Cloud Phone, Proxy và Máy chủ riêng là gì? Cách chọn đúng dịch vụ Cloud cho MMO & Test App](https://chuyenmmo.store/huong-dan/cloud-phone-proxy-cho-mmo/): Giải thích dễ hiểu sự khác nhau giữa Cloud VPS, Cloud Phone, Proxy và Máy chủ riêng cùng các thông số cần kiểm tra trước khi thuê gói tại ThueCloud.
+- [Top mẫu Workflow n8n miễn phí cho người mới bắt đầu: Nhắc việc & Gom ý tưởng tự động](https://chuyenmmo.store/huong-dan/mau-workflow-n8n-mien-phi/): Giới thiệu 2 mẫu workflow n8n công khai miễn phí dễ áp dụng nhất cho dân văn phòng: Nhắc việc từ Google Sheets qua Telegram và Gom ý tưởng bằng giọng nói vào Google Sheets.
+
+## Dịch vụ Cloud 24/7 (Đối tác ThueCloud)
+- **Cloud VPS** (https://chuyenmmo.store/#cloud): Máy chủ ảo chạy n8n, chatbot AI hoặc website 24/7 kể cả khi tắt máy tính cá nhân.
+- **Cloud Phone** (https://chuyenmmo.store/#cloud): Điện thoại Android từ xa để thử ứng dụng, kiểm tra giao diện và vận hành MMO.
+- **Proxy** (https://chuyenmmo.store/#cloud): Chuyển kết nối qua máy chủ trung gian để kiểm tra hiển thị theo khu vực IP.
+- **Máy chủ riêng** (https://chuyenmmo.store/#cloud): Toàn bộ tài nguyên máy chủ vật lý cho cơ sở dữ liệu lớn hoặc nhiều ứng dụng chạy đồng thời.
+
+## Mẫu Workflow n8n miễn phí
+- [Nhắc việc từ Google Sheets qua Telegram](https://n8n.io/workflows/22237-send-one-off-and-repeating-reminders-from-google-sheets-to-telegram/): Đọc lịch nhắc việc trong bảng tính và gửi tin nhắn khi đến hạn. (Ứng dụng: Google Sheets, Telegram)
+- [Gom ý tưởng từ Telegram vào Google Sheets](https://n8n.io/workflows/8377-capture-and-organize-ideas-via-telegram-with-gpt-4-and-google-sheets/): Ghi nhận ý tưởng gửi bằng tin nhắn hoặc giọng nói và sắp xếp chúng trong bảng tính. (Ứng dụng: Telegram, AI, Google Sheets)
+
+## Chính sách & Hỗ trợ
+- [Chính sách bảo mật, điều khoản sử dụng và liên hệ](https://chuyenmmo.store/?view=policies)

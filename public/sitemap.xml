@@ -2,61 +2,103 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://chuyenmmo.store/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://chuyenmmo.store/?workflow=chatbot-facebook</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://chuyenmmo.store/huong-dan/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/huong-dan/workflow-n8n-la-gi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/huong-dan/chatbot-ai-facebook-zalo-telegram/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/huong-dan/chay-n8n-24-7-tren-cloud-vps/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/huong-dan/dang-bai-facebook-wordpress-tu-dong-ai/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/huong-dan/cloud-phone-proxy-cho-mmo/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/huong-dan/mau-workflow-n8n-mien-phi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/workflow/chatbot-facebook/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chuyenmmo.store/?workflow=chatbot-telegram</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://chuyenmmo.store/workflow/chatbot-telegram/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chuyenmmo.store/?workflow=lich-dang-facebook</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://chuyenmmo.store/workflow/lich-dang-facebook/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chuyenmmo.store/?workflow=chatbot-zalo</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://chuyenmmo.store/workflow/chatbot-zalo/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chuyenmmo.store/?workflow=bien-ban-cuoc-hop</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://chuyenmmo.store/?workflow=ban-tin-nganh</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://chuyenmmo.store/?workflow=wordpress-tu-dong</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://chuyenmmo.store/workflow/bien-ban-cuoc-hop/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chuyenmmo.store/?workflow=cham-cong-tin-nhan</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://chuyenmmo.store/workflow/ban-tin-nganh/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/workflow/wordpress-tu-dong/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chuyenmmo.store/workflow/cham-cong-tin-nhan/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://chuyenmmo.store/?view=policies</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>

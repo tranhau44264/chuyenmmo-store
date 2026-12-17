@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kho Nguyên Liệu MMO — Hướng dẫn &amp; Workflow n8n AI</title>
+    <link>https://chuyenmmo.store/</link>
+    <description>Thư viện Workflow n8n AI, hướng dẫn tự động hóa và dịch vụ Cloud 24/7 tại chuyenmmo.store.</description>
+    <language>vi</language>
+    <atom:link href="https://chuyenmmo.store/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Workflow n8n là gì? 8 ứng dụng tự động hóa thực chiến cho văn phòng &amp; bán hàng</title>
+      <link>https://chuyenmmo.store/huong-dan/workflow-n8n-la-gi/</link>
+      <guid>https://chuyenmmo.store/huong-dan/workflow-n8n-la-gi/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Giải thích dễ hiểu workflow n8n là gì, cách hoạt động, chi phí tự host trên Cloud VPS và danh sách 8 workflow n8n AI phổ biến nhất năm 2026 tại chuyenmmo.store.</description>
+    </item>
+    <item>
+      <title>So sánh Chatbot AI Facebook, Zalo và Telegram bằng n8n: Chủ shop nên cài kênh nào trước?</title>
+      <link>https://chuyenmmo.store/huong-dan/chatbot-ai-facebook-zalo-telegram/</link>
+      <guid>https://chuyenmmo.store/huong-dan/chatbot-ai-facebook-zalo-telegram/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Bảng so sánh chi tiết Chatbot Facebook AI, Chatbot Zalo AI và Chatbot Telegram AI dùng workflow n8n về giá mẫu, độ phức tạp tích hợp và ngành nghề phù hợp.</description>
+    </item>
+    <item>
+      <title>Cách chọn Cloud VPS chạy n8n 24/7 ổn định, không cần bật máy tính cá nhân</title>
+      <link>https://chuyenmmo.store/huong-dan/chay-n8n-24-7-tren-cloud-vps/</link>
+      <guid>https://chuyenmmo.store/huong-dan/chay-n8n-24-7-tren-cloud-vps/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Hướng dẫn chọn cấu hình CPU, RAM, ổ đĩa Cloud VPS chạy workflow n8n và chatbot AI 24/7 mượt mà, so sánh Cloud VPS với n8n Cloud và Máy chủ riêng.</description>
+    </item>
+    <item>
+      <title>Tự động viết và hẹn lịch đăng bài Facebook &amp; WordPress bằng AI Workflow n8n</title>
+      <link>https://chuyenmmo.store/huong-dan/dang-bai-facebook-wordpress-tu-dong-ai/</link>
+      <guid>https://chuyenmmo.store/huong-dan/dang-bai-facebook-wordpress-tu-dong-ai/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Hướng dẫn quy trình dùng n8n + Google Sheets + AI tự soạn nội dung, gắn ảnh và đăng bài đều đặn lên nhiều Fanpage Facebook và website WordPress.</description>
+    </item>
+    <item>
+      <title>Cloud Phone, Proxy và Máy chủ riêng là gì? Cách chọn đúng dịch vụ Cloud cho MMO &amp; Test App</title>
+      <link>https://chuyenmmo.store/huong-dan/cloud-phone-proxy-cho-mmo/</link>
+      <guid>https://chuyenmmo.store/huong-dan/cloud-phone-proxy-cho-mmo/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Giải thích dễ hiểu sự khác nhau giữa Cloud VPS, Cloud Phone, Proxy và Máy chủ riêng cùng các thông số cần kiểm tra trước khi thuê gói tại ThueCloud.</description>
+    </item>
+    <item>
+      <title>Top mẫu Workflow n8n miễn phí cho người mới bắt đầu: Nhắc việc &amp; Gom ý tưởng tự động</title>
+      <link>https://chuyenmmo.store/huong-dan/mau-workflow-n8n-mien-phi/</link>
+      <guid>https://chuyenmmo.store/huong-dan/mau-workflow-n8n-mien-phi/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Giới thiệu 2 mẫu workflow n8n công khai miễn phí dễ áp dụng nhất cho dân văn phòng: Nhắc việc từ Google Sheets qua Telegram và Gom ý tưởng bằng giọng nói vào Google Sheets.</description>
+    </item>
+    <item>
+      <title>Chatbot Facebook AI — Workflow n8n AI</title>
+      <link>https://chuyenmmo.store/workflow/chatbot-facebook/</link>
+      <guid>https://chuyenmmo.store/workflow/chatbot-facebook/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Trả lời tin nhắn Fanpage và ghi thông tin khách về bảng theo dõi.</description>
+    </item>
+    <item>
+      <title>Chatbot Telegram AI — Workflow n8n AI</title>
+      <link>https://chuyenmmo.store/workflow/chatbot-telegram/</link>
+      <guid>https://chuyenmmo.store/workflow/chatbot-telegram/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Tạo trợ lý AI trả lời tin nhắn trong Telegram theo kịch bản của bạn.</description>
+    </item>
+    <item>
+      <title>Viết bài và hẹn lịch Facebook — Workflow n8n AI</title>
+      <link>https://chuyenmmo.store/workflow/lich-dang-facebook/</link>
+      <guid>https://chuyenmmo.store/workflow/lich-dang-facebook/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Tự động hóa khâu soạn nội dung và đăng lên Fanpage theo lịch đã đặt.</description>
+    </item>
+    <item>
+      <title>Chatbot Zalo AI — Workflow n8n AI</title>
+      <link>https://chuyenmmo.store/workflow/chatbot-zalo/</link>
+      <guid>https://chuyenmmo.store/workflow/chatbot-zalo/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Hỗ trợ trả lời câu hỏi của khách và gửi thông tin sản phẩm qua Zalo.</description>
+    </item>
+    <item>
+      <title>Biên bản và phụ đề từ cuộc họp — Workflow n8n AI</title>
+      <link>https://chuyenmmo.store/workflow/bien-ban-cuoc-hop/</link>
+      <guid>https://chuyenmmo.store/workflow/bien-ban-cuoc-hop/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Chuyển nội dung ghi lại thành phụ đề, biên bản hoặc bản nháp bài viết.</description>
+    </item>
+    <item>
+      <title>Bản tin ngành có trích nguồn — Workflow n8n AI</title>
+      <link>https://chuyenmmo.store/workflow/ban-tin-nganh/</link>
+      <guid>https://chuyenmmo.store/workflow/ban-tin-nganh/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Tổng hợp các tin theo chủ đề thành bản tin có đường dẫn nguồn.</description>
+    </item>
+    <item>
+      <title>Viết và đăng bài WordPress — Workflow n8n AI</title>
+      <link>https://chuyenmmo.store/workflow/wordpress-tu-dong/</link>
+      <guid>https://chuyenmmo.store/workflow/wordpress-tu-dong/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Đưa nội dung từ chủ đề đã chọn vào quy trình xuất bản WordPress.</description>
+    </item>
+    <item>
+      <title>Chấm công qua tin nhắn — Workflow n8n AI</title>
+      <link>https://chuyenmmo.store/workflow/cham-cong-tin-nhan/</link>
+      <guid>https://chuyenmmo.store/workflow/cham-cong-tin-nhan/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0700</pubDate>
+      <description>Ghi nhận thông tin chấm công từ tin nhắn vào quy trình theo dõi nội bộ.</description>
+    </item>
+  </channel>
+</rss>
